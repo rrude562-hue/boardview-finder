@@ -1,0 +1,5 @@
+{
+  "name": "BoardView Finder",
+  "description": "An application to find board view (.brd) files for motherboards and other circuit boards using Google Search.",
+  "requestFramePermissions": []
+}
